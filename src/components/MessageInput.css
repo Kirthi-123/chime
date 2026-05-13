@@ -1,0 +1,28 @@
+/* MessageInput.css */
+.message-input-form {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.message-input {
+  width: 85%;
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.send-btn {
+  width: 12%;
+  padding: 10px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.send-btn:hover {
+  background-color: #45a049;
+}
